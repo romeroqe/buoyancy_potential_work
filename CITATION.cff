@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite Moreles et al. (2025) as listed below."
+type: software
+title: Buoyancy Potential Work
+authors:
+  - family-names: Romero
+    given-names: Emmanuel
+    orcid: "https://orcid.org/0000-0001-9627-6770"
+  - family-names: Moreles
+    given-names: Efraín
+    orcid: "https://orcid.org/0000-0002-3196-8896"
+repository-code: "https://github.com/romeroqe/buoyancy_potential_work"
+license: GPL-3.0-only
+preferred-citation:
+  type: article
+  title: >-
+    The global ocean mixed layer depth derived from an energy approach
+    based on buoyancy work
+  authors:
+    - family-names: Moreles
+      given-names: Efraín
+      orcid: "https://orcid.org/0000-0002-3196-8896"
+    - family-names: Romero
+      given-names: Emmanuel
+      orcid: "https://orcid.org/0000-0001-9627-6770"
+    - family-names: Ramos-Musalem
+      given-names: Karina
+      orcid: "https://orcid.org/0000-0002-4022-9024"
+    - family-names: Tenorio-Fernandez
+      given-names: Leonardo
+      orcid: "https://orcid.org/0000-0002-6422-9184"
+  journal: Ocean Science
+  year: 2025
+  volume: 21
+  issue: 5
+  start: 2019
+  end: 2039
+  doi: "10.5194/os-21-2019-2025"
